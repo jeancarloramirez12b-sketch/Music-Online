@@ -1,0 +1,111 @@
+h1 {
+    color: red;
+}
+h2 {
+    color: red;
+    text-align: center;
+}
+ul {
+    color: white;
+}
+p {
+    color: white;
+}
+a {
+    color: yellow;
+}
+body {
+    font-family: 'Times New Roman', Times, serif;
+    background-image: url("fondo.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin:0;
+}
+header {
+    background-color: goldenrod;
+    color: rgb(6, 6, 6);
+    padding: 15xp;
+    text-align: center;
+}
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 10px;
+}
+nav ul li {
+    display:inline-block;
+    margin: 0 15px;
+}
+head h1 {
+    font-size: 5em;
+    margin: 0;
+}
+table {
+    width: 100%;
+    margin: 0 auto;
+    border-collapse: collapse;
+    background-color: rgb(197, 67, 67);
+}
+th, td {
+    padding: 5px;
+    text-align: left;
+    border-bottom: 1px solid blue;
+}
+th {
+  background-color: green;
+  color: #000;
+}
+tr:hover {
+    background-color: aliceblue;
+}
+
+label {
+    color: white;
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+input, select, textarea {
+    color: white;
+    width: 50%;
+    padding: 8px;
+    margin-bottom: 15px;
+    border: 5px solid white;
+    border-radius: 4px;
+}
+
+input[type="submit"] {
+    background-color: rgb(25, 153, 25);
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+input[type="submit"]hover {
+    background-color: rgb(70, 169, 70);
+}
+.car-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    max-width: 900px;
+    justify-content: left;
+} 
+h3 {
+    color: red;
+}
+.row {
+    display: flex;
+    flex-wrap: wrap;
+
+}
+aside {
+    flex: 20%;
+    height: 300px;
+    background-color: goldenrod ;
+}
+figcaption {
+    color: yellow;
+    text-align: center;
+    flex: 25%;
+}
